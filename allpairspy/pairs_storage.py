@@ -1,4 +1,5 @@
 from itertools import combinations
+from typing import Any
 
 
 class Node:
@@ -23,7 +24,7 @@ class Node:
         self.__counter += 1
 
 
-key_cache = {}
+key_cache: dict[tuple[Any, ...], tuple[Any, ...]] = {}
 
 
 def key(items):
